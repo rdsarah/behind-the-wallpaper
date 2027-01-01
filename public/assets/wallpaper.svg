@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="292" viewBox="0 0 220 292">
+  <defs>
+    <linearGradient id="yellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8c24e"/>
+      <stop offset=".5" stop-color="#e2ba43"/>
+      <stop offset="1" stop-color="#e8c24e"/>
+    </linearGradient>
+    <g id="damask" fill="none" stroke="#90691d" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-52C-3-32-30-24-30-6S-11 15 0 31C11 15 30 11 30-6S3-32 0-52Z"/>
+      <path d="M0-35C-9-24-14-16-14-7S-7 10 0 19C7 10 14 2 14-7S9-24 0-35Z"/>
+      <path d="M0 31C-17 38-29 50-20 64C-13 74-2 76 0 84C2 76 13 74 20 64C29 50 17 38 0 31Z"/>
+      <path d="M0-52V-65M0 84V95M-30-6C-43-13-48-3-43 9S-28 25-17 29M30-6C43-13 48-3 43 9S28 25 17 29M-20 64Q-43 55-44 39M20 64Q43 55 44 39"/>
+      <path d="M0-27C-10-12-9-5 0 4C9-5 10-12 0-27ZM0 44Q-18 58 0 72Q18 58 0 44Z" fill="#a47b22" fill-opacity=".16"/>
+      <circle cy="31" r="3"/>
+      <path d="M-44 39q-7-10-11-5m99 5q7-10 11-5"/>
+    </g>
+    <g id="repeat" opacity=".34">
+      <use href="#damask" x="55" y="73"/>
+      <use href="#damask" x="165" y="219"/>
+    </g>
+  </defs>
+  <rect width="220" height="292" fill="url(#yellow)"/>
+  <!-- A coordinated half-drop repeat; the matching copies wrap every tile edge. -->
+  <use href="#repeat" x="-220"/><use href="#repeat" x="220"/>
+  <use href="#repeat" y="-292"/><use href="#repeat" y="292"/>
+  <use href="#repeat"/>
+</svg>
